@@ -16,7 +16,8 @@ What makes LightServer special is the Apps, which include 1000s of hours of codi
 ###LightKit Feature Lists
 
 **Home:**
-*Scenes: Save 6 lighting scenes, which can be instantly recalled when desired. Set the right lighting atmosphere for the moment, mood lighting to rave party.
+
+* Scenes: Save 6 lighting scenes, which can be instantly recalled when desired. Set the right lighting atmosphere for the moment, mood lighting to rave party.
 * Lights: Connect as many lights as you wish, you can control in a group or individually.
 * Random: Quickly create scenes by using the random colors and effect feature.
 * Store: Have a specific scene load when you re-power the device.
