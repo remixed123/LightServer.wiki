@@ -16,74 +16,58 @@ What makes LightServer special is the Apps, which include 1000s of hours of codi
 ###LightKit Feature Lists
 
 **Home:**
-•	Scenes: Save 6 lighting scenes, which can be instantly recalled when desired. Set the right lighting atmosphere for the moment, mood lighting to rave party.
-•	Lights: Connect as many lights as you wish, you can control in a group or individually.
-•	Random: Quickly create scenes by using the random colors and effect feature.
-•	Store: Have a specific scene load when you re-power the device.
-•	Add: Simply add a new set of lights to your Wi-Fi network, with a one step process.
+*Scenes: Save 6 lighting scenes, which can be instantly recalled when desired. Set the right lighting atmosphere for the moment, mood lighting to rave party.
+* Lights: Connect as many lights as you wish, you can control in a group or individually.
+* Random: Quickly create scenes by using the random colors and effect feature.
+* Store: Have a specific scene load when you re-power the device.
+* Add: Simply add a new set of lights to your Wi-Fi network, with a one step process.
 
 **Color Wheel:**
-•	Selection: Select the exact color you want, and run a lighting effect on the color.
-•	Banks: Bank A for subtle mood lighting effects, bank B for party lighting effects.
-•	Control: Adjust the speed, brightness and direction of the effect.
+* Selection: Select the exact color you want, and run a lighting effect on the color.
+* Banks: Bank A for subtle mood lighting effects, bank B for party lighting effects.
+* Control: Adjust the speed, brightness and direction of the effect.
 
 **Candy Cane:**
-•	Selection: Select up to 5 colors and have different lighting effects run on these colors.
-
-•	Banks: Bank A for subtle mood lighting effects, bank B for party lighting effects.
-
-•	Control: Change speed, direction and brightness of the selected effect.
+* Selection: Select up to 5 colors and have different lighting effects run on these colors.
+* Banks: Bank A for subtle mood lighting effects, bank B for party lighting effects.
+* Control: Change speed, direction and brightness of the selected effect.
 
 **Music & Microphone:**
-•	Music: Use music in your music library to create lighting effects. 
-
-•	Microphone: Use your devices microphone to create lighting effects.
-
-•	Effects: There are 32 different effects, located in 4 banks. 
-
-•	Auto-Sound Levelling: For best result with various volumes, use auto-sound leveling.
-
-•	Auto-Rotate: Automatically rotate through different lighting effects at a set time interval.
+* Music: Use music in your music library to create lighting effects. 
+* Microphone: Use your devices microphone to create lighting effects.
+* Effects: There are 32 different effects, located in 4 banks. 
+* Auto-Sound Levelling: For best result with various volumes, use auto-sound leveling.
+* Auto-Rotate: Automatically rotate through different lighting effects at a set time interval.
 
 **Photo Scan:**
-•	Photo Library: Use photos in your photo library to change the colors of your lights.
+* Photo Library: Use photos in your photo library to change the colors of your lights.
 
 **Tilt Adjust:**
-•	Accelerometer: Use the devices accelerometer to change the light's color.
+* Accelerator: Use the devices accelerator to change the light's color.
 
 **Sports Teams:**
-•	Color Database: Select your favourite sports team from our color database and then run lighting effects from its colors.
-
-•	Banks: Bank A for subtle mood lighting effects, bank B for party lighting effects.
-
-•	Control: Change the speed, brightness or direction of the lighting effect.
+* Color Database: Select your favorite sports team from our color database and then run lighting effects from its colors.
+* Banks: Bank A for subtle mood lighting effects, bank B for party lighting effects.
+* Control: Change the speed, brightness or direction of the lighting effect.
 
 **Events and Nations:** 
-•	Color Database: Select an event or nation and have its colors displayed, these colors can then be effected in various ways.
-
-•	Banks: Bank A for subtle mood lighting effects, bank B for party lighting effects.
-
-•	Control: Change the speed, brightness and direction of the lighting effect.
+* Color Database: Select an event or nation and have its colors displayed, these colors can then be effected in various ways.
+* Banks: Bank A for subtle mood lighting effects, bank B for party lighting effects.
+* Control: Change the speed, brightness and direction of the lighting effect.
 
 **Effects:**
-•	16 Random Color Effects: Randomly create colors to be used in effects, press again to generate new colors.
-
-•	4 Multi Color Effects: These effects will use many different colors.
-
-•	2 Set Color Effects: Rainbow and Color Wheel.
-
-•	Control: Adjust the speed, brightness and direction of the lighting effects
+* 16 Random Color Effects: Randomly create colors to be used in effects, press again to generate new colors.
+* 4 Multi Color Effects: These effects will use many different colors.
+* 2 Set Color Effects: Rainbow and Color Wheel.
+* Control: Adjust the speed, brightness and direction of the lighting effects
 
 # Software and Hardware Prerequisites
 
 ### Software Required 
-1)	LightServer Application Binary  – Github location
-
-2)	LightServer Web Pages (Only required if you want to control LightServer via a web browser) – Github location
-
-3)	Texas Instruments Uniflash for TI Microcontrollers (MCU) and Sitara Processors - http://www.ti.com/tool/uniflash 
-
-4)	Texas Instruments UniFlash for the CC3100/CC3200 – http://processors.wiki.ti.com/index.php/CCS_UniFlash_-_CC3100/CC3200_Edition 
+1) LightServer Application Binary  – Github location
+2) LightServer Web Pages (Only required if you want to control LightServer via a web browser) – Github location
+3) Texas Instruments Uniflash for TI Microcontrollers (MCU) and Sitara Processors - http://www.ti.com/tool/uniflash 
+4) Texas Instruments UniFlash for the CC3100/CC3200 – http://processors.wiki.ti.com/index.php/CCS_UniFlash_-_CC3100/CC3200_Edition 
 
 5)	Texas Instruments CC3100/CC3200 Firmware Service Packs - http://www.ti.com/tool/cc3100sdk 
 
@@ -155,7 +139,6 @@ If you do not have a Wifi network available, or if you just prefer to. You can c
 
 4)	You can now control the Lights via the Apps or a web browser (if you included the internal webpages)
 Adding LightServer to Wifi Network Using Access Point Mode
-
 
 
 
