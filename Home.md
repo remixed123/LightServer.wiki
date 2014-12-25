@@ -1,36 +1,30 @@
-### LightServer Introduction
+# LightServer Introduction
 
-#What is LightServer?
+### What is LightServer?
 
 LightServer is a Wifi enabled embedded device which controls RGB Intelligent lighting in various ways. You can control the lights via iOS Apps or via a webpages that are on the device.
 
 The quickest way to understand what LightServer does, is to view the demos on the Vimeo - https://vimeo.com/album/3015956 
 
-# iOS Apps
+### iOS Apps
 
 I have developed a number of iOS Apps which make controlling the lights super simple. These are being sold on the App Store for a minimal cost. The Apps include about months of hard works, so I hope you understand the need to include a small price. If you do not have an iOS device, or if you do not wish to purchase the iOS Apps, you can still control the lights via any web browser. Though some features, for example music synchronization are only possible via the iOS Apps. 
 
 LightKit is the main app, which has many features which are listed below. There is also LightTunes, which is a dedicated music synchronization app and LightDrum, which is an interactive Light and Drum App.
 What makes LightServer special is the Apps, which include 1000s of hours of coding to build Apps that make controlling RGB lights simple. 
 
-#LightKit Feature Lists
+###LightKit Feature Lists
 
 **Home:**
 •	Scenes: Save 6 lighting scenes, which can be instantly recalled when desired. Set the right lighting atmosphere for the moment, mood lighting to rave party.
-
 •	Lights: Connect as many lights as you wish, you can control in a group or individually.
-
 •	Random: Quickly create scenes by using the random colors and effect feature.
-
 •	Store: Have a specific scene load when you re-power the device.
-
 •	Add: Simply add a new set of lights to your Wi-Fi network, with a one step process.
 
 **Color Wheel:**
 •	Selection: Select the exact color you want, and run a lighting effect on the color.
-
 •	Banks: Bank A for subtle mood lighting effects, bank B for party lighting effects.
-
 •	Control: Adjust the speed, brightness and direction of the effect.
 
 **Candy Cane:**
