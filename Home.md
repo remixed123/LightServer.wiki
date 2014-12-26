@@ -4,7 +4,9 @@ You will find the following section below to help you understand, setup and inst
 
 * [LightServer Introduction](https://github.com/remixed123/LightServer/wiki#lightserver-introduction)
 * [Software and Hardware Prerequisites](https://github.com/remixed123/LightServer/wiki#software-and-hardware-prerequisites)
-* Installation and Setup Steps
+* [Installation and Setup Steps](https://github.com/remixed123/LightServer/wiki#installation-and-setup-steps)
+
+***
 
 # LightServer Introduction
 
@@ -70,6 +72,8 @@ What makes LightServer special is the Apps, which include 1000s of hours of codi
 * 2 Set Color Effects: Rainbow and Color Wheel.
 * Control: Adjust the speed, brightness and direction of the lighting effects
 
+***
+
 # Software and Hardware Prerequisites
 
 ### Software Required 
@@ -109,6 +113,7 @@ You will also need some tools and resources.
 1. Female DC Power Adapter (2.1mm jack to screw terminal block) - https://www.adafruit.com/products/368 
 1. 5v Power Supply (+ center). We recommend the following for many lights - https://www.adafruit.com/products/658 
 
+***
 
 # Installation and Setup Steps
 
