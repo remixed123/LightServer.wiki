@@ -138,6 +138,8 @@ If you would like to use the iOS apps, you can install them from the AppStore. S
 * LightTunes - this is a specialty music synchronization app
 * LightDrum - this is a interactive app that creates lighting effects while playing a virtual drum
 
+**Note:** All apps are iPhone versions, so if using an iPad make sure you select the iPhone Apps option.
+
 ### Adding LightServer to Wifi Network Using SmartConfig
 If you wish to add LightServer to your home Wifi network, this can be accomplished simply from within LightKit. 
 
