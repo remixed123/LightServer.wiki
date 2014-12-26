@@ -1,3 +1,11 @@
+# Content
+
+You will find the following section below to help you understand, setup and install LightServer.
+
+* LightServer Introduction
+* Software and Hardware Prerequisites
+* Installation and Setup Steps
+
 # LightServer Introduction
 
 ### What is LightServer?
@@ -102,7 +110,7 @@ You will also need some tools and resources.
 1. 5v Power Supply (+ center). We recommend the following for many lights - https://www.adafruit.com/products/658 
 
 
-# Installation Steps
+# Installation and Setup Steps
 
 ### Assemble LightServer BoosterPack
 
