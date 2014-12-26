@@ -2,13 +2,13 @@
 
 You will find the following section below to help you understand, setup and install LightServer.
 
-* [LightServer Introduction](https://github.com/remixed123/LightServer/wiki#lightserver-introduction)
-* [Software and Hardware Prerequisites](https://github.com/remixed123/LightServer/wiki#software-and-hardware-prerequisites)
-* [Installation and Setup Steps](https://github.com/remixed123/LightServer/wiki#installation-and-setup-steps)
+1. [LightServer Introduction](https://github.com/remixed123/LightServer/wiki#lightserver-introduction)
+1. [Software and Hardware Prerequisites](https://github.com/remixed123/LightServer/wiki#software-and-hardware-prerequisites)
+1. [Installation and Setup Steps](https://github.com/remixed123/LightServer/wiki#installation-and-setup-steps)
 
 ***
 
-# LightServer Introduction
+# 1) LightServer Introduction
 
 ### What is LightServer?
 
@@ -74,7 +74,7 @@ What makes LightServer special is the Apps, which include 1000s of hours of codi
 
 ***
 
-# Software and Hardware Prerequisites
+# 2) Software and Hardware Prerequisites
 
 ### Software Required 
 1. LightServer Application Binary  – Github location
@@ -115,7 +115,7 @@ You will also need some tools and resources.
 
 ***
 
-# Installation and Setup Steps
+# 3) Installation and Setup Steps
 
 ### Assemble LightServer BoosterPack
 
