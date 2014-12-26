@@ -8,7 +8,7 @@ You will find the following section below to help you understand, setup and inst
 
 ***
 
-# 1) LightServer Introduction
+# LightServer Introduction
 
 ### What is LightServer?
 
@@ -74,7 +74,7 @@ What makes LightServer special is the Apps, which include 1000s of hours of codi
 
 ***
 
-# 2) Software and Hardware Prerequisites
+# Software and Hardware Prerequisites
 
 ### Software Required 
 1. LightServer Application Binary  – Github location
@@ -115,7 +115,7 @@ You will also need some tools and resources.
 
 ***
 
-# 3) Installation and Setup Steps
+# Installation and Setup Steps
 
 ### Assemble LightServer BoosterPack
 
