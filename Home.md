@@ -106,22 +106,54 @@ You will also need some tools and resources.
 
 ### Assemble LightServer BoosterPack
 
+You will need to solder the components onto the LightServer BoosterPack, it is a relatively simple process as there are so few parts. 
+
+Please view the video here for details - YOUTUBE or VIMEO Video 
 
 ### Install LightServer Application Firmware
 
+The application firmware can be installed by using the code or the binary, you will use different tools for these options. If you are not a programmer and are not wishing to make changes to the application code, then it is recommended that you following the Binary Option instructions below. If you are a programmer and want to make changes to the code or learn about the code, then follow the Code Option below.
+
+**Installing Application Firmware Binary Option**
+
+1. Make sure you have installed UnFlash (Texas Instruments Uniflash for TI Microcontrollers (MCU) and Sitara Processors Version)
+1. 
+1.
+1.
+
+**Installing Application Firmware Code Option**
+
 
 ### Install LightServer Web Pages 
+
 This is only required if you want to control LightServer via any web browser. 
 
 ### Assemble LightServer and Lights
 
 ### Installing Apps
 
+If you would like to use the iOS apps, you can install them from the AppStore. Search on the following names to find the apps.
+
+* LightKit RGB - this is the main apps that has most features
+* LightTunes - this is a specialty music synchronization app
+* LightDrum - this is a interactive app that creates lighting effects while playing a virtual drum
+
 ### Adding LightServer to Wifi Network Using SmartConfig
 If you wish to add LightServer to your home Wifi network, this can be accomplished simply from within LightKit. 
 
+1. Make sure LightServer is receiving power and the LED on the Tiva C LaunchPad is lite Red (if not Red, then restart LighServer while holding down the SW2 button)
+1. Start the LightKit App on an iOS Device (iPhone, iPad or iPod)
+1. On the home screen press the + (Add) icon
+1. On the Add New LightServer Screen enter the following details
+1. 1. Password - this is your Wifi Router/Access Point Password
+1. 1. Device Name - this is what ever name you want to call LightServer
+1. Press the SW2 button on the Tiva C LaunchPad, the light on the LaunchPad will turn Yellow
+1. Press Start to begin the SmartConfig process
+1. Once LightServer has been added to the network, you will receive a notification tell you. You will also notice that the LED on the Tiva C LaunchPad will have turn blue.
+1. You will now be able to configure the Lights, this can be done by pressing the Back button to return to the Home tab and then pressing the blue arrow next to your new device name.
 
 ### Connecting Directly to LightServer
+
 If you do not have a Wifi network available, or if you just prefer to. You can connect to LightServer directly, by placing LightServer into AccessPoint mode. Please see the steps below.
 
 1. Hold down button SW2 button on the Tiva C LaunchPad when you connect the power
