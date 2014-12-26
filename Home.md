@@ -3,7 +3,7 @@
 You will find the following section below to help you understand, setup and install LightServer.
 
 * [LightServer Introduction](https://github.com/remixed123/LightServer/wiki#lightserver-introduction)
-* Software and Hardware Prerequisites
+* [Software and Hardware Prerequisites](https://github.com/remixed123/LightServer/wiki#software-and-hardware-prerequisites)
 * Installation and Setup Steps
 
 # LightServer Introduction
