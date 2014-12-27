@@ -202,13 +202,13 @@ If you would like to use the iOS apps, you can install them from the AppStore. S
 
 You have 2 main option of connecting to LightServer. 
 
-1. Station Mode - This adds LightServer to existing Wifi Network/Router/Access Point
-1. Access Point Mode - This turns LightServer into a Wifi Network/Router/Access Point. Which enables directly connecting to LightServer when no Access Point is available.
+1. **Station Mode** - This adds LightServer to existing Wifi Network/Router/Access Point. This allows you to use the iOS apps while having your iOS device still connected to the Internet.
+1. **Access Point Mode** - This turns LightServer into a Wifi Network/Router/Access Point. Which enables directly connecting to LightServer when no Access Point is available.
 
 You have 2 options to join LightServer to an existing Wifi Network/Router/Access Point.
 
-1. Using SmartConfig - This is a super simple 1 step process. **Highly Recommended**
-1. Using Access Point Mode - This is done via LightServer internal web pages.
+1. **Using SmartConfig** - This is a super simple 1 step process. **Highly Recommended**
+1. **Using Access Point Mode** - This is done via LightServer internal web pages.
 
 ### Adding LightServer to Wifi Network Using SmartConfig
 
