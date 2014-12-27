@@ -126,6 +126,14 @@ You will need to solder the components onto the LightServer BoosterPack, it is a
 
 Please view the video here for details - YOUTUBE or VIMEO Video 
 
+### Install LightServer Web Pages 
+
+**Note:** This is only required if you want to control LightServer via any web browser.
+
+1. Make sure that you have connected the CC3100 BoosterPack to the CC3100 Advanced Emulation BoosterPack and plugged the USB Cable into the CC3100 Advanced Emulation BoosterPack. More details available here - http://processors.wiki.ti.com/index.php/CC31xx_Quick_Start_Guide
+1. Before starting you will need to determine the correct COM Port number. This is done by opening Device Manager in Windows Control Panel and obtaining the COM Port Number for the 3rd COM Port in the list for COM Ports.
+1. 
+
 ### Install LightServer Application Firmware
 
 The application firmware can be installed by using the code or the binary, you will use different tools for these options. If you are not a programmer and are not wishing to make changes to the application code, then it is recommended that you following the Binary Option instructions below. If you are a programmer and want to make changes to the code or learn about the code, then follow the Code Option below.
@@ -133,16 +141,29 @@ The application firmware can be installed by using the code or the binary, you w
 **Installing Application Firmware Binary Option**
 
 1. Make sure you have installed UniFlash (Texas Instruments Uniflash for TI Microcontrollers (MCU) and Sitara Processors Version). **Note:** There are 2 different versions of UniFlash, make sure you are using the correct one!
-1. 
-1.
-1.
+1. Start UniFlash and open 
+1. Press New Target Configuration. The Create CCXML File Dialog will then be presented.
+1. Select **Stellaris In-Circuit Debug Interface** for Connection
+1. Select **Tiva TM4C123GH6PM** for Board or Device and then select OK
+1. Select the Program menu option and then the select Load Binary Program menu item
+1. In the Open Target Binary dialog box, select Browse and then select LightServer_Tiva_C_CC3100b.bin file (Which you should have obtained from the LightServer Resources Repository previously)
+1. The Target Core should be Stellaris In-Circuit Debug Interface/CORTEX_M4_0, if not make sure this is selected
+1. Enter 0000 for the Start Address
+1. Press OK. 
+1. UniFlash will now program the LightServer Application to the Tiva C LaunchPad
+1. When it return "Operation Writing flash memory returned" you know it has successfully completed the process. 
 
 **Installing Application Firmware Code Option**
 
+**Note:** This is only required if you intend to develop the code, add features, alter lighting effects etc. To be able to control the lights using the iOS Apps, you will not need to follow these steps.
 
-### Install LightServer Web Pages 
+1. Install Code Composure Studio (CCS) v6
+1. From within CCS, select View menu and CCS App Center Option.
+1. Install TI-RTOS for the Tiva C by checking the appropriate box
+1. Import the Project from the LightServer Repository - https://github.com/remixed123/LightServer
+1. Debug the Application by pressing the debug icon, this will also install the LightServer Application on the Tiva C LaunchPad
 
-This is only required if you want to control LightServer via any web browser. 
+
 
 ### Assemble LightServer and Lights
 
