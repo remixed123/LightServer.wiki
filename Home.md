@@ -110,11 +110,10 @@ You will also need some tools and resources.
 
 1. Texas Instruments Tiva C LaunchPad – https://store.ti.com/Tiva-C-LaunchPad.aspx 
 1. Texas Instruments SimpleLink Wi-Fi CC3100 BoosterPack and Advanced Emulation BoosterPack - https://store.ti.com/cc3100boost-cc31xxemuboost.aspx
-1. LightServer BoosterPack  - Github location for eagle
-1. LightServer BoosterPack BOM items – Githib location for BOM
-1. RGB Lights (WS8212b). Recommend the NeoPixels - https://www.adafruit.com/category/168
+1. LightServer BoosterPack  - https://github.com/remixed123/LightServer_Resources/blob/master/LightServerBoost.zip (Press Raw to download)
+1. LightServer BoosterPack BOM items – https://github.com/remixed123/LightServer_Resources/blob/master/LightServerBoostBOM.txt
+1. RGB Lights (WS8212B). Recommended are Seeed Studios (http://www.seeedstudio.com/depot/LED-Strip-c-81_79/?ref=side) or Adafruit NeoPixels (https://www.adafruit.com/category/168)
 1. 3-Pin JST SM Plug + Receptacle Cable - https://www.adafruit.com/products/1663 
-1. Female DC Power Adapter (2.1mm jack to screw terminal block) - https://www.adafruit.com/products/368 
 1. 5v Power Supply (+ center). We recommend the following for many lights - https://www.adafruit.com/products/658 
 
 ***
@@ -180,7 +179,6 @@ If you do not have a Wifi network available, or if you just prefer to. You can c
 1. Use any device to connect to the Wifi Access Point you will now see, it will be called LIghtServerAP. You can do this via a computer or mobile device.
 1. You can now control the Lights via the Apps or a web browser (if you included the internal webpages)
 Adding LightServer to Wifi Network Using Access Point Mode
-
 
 
 
