@@ -81,19 +81,22 @@ What makes LightServer special is the Apps, which include 1000s of hours of codi
 Many resources are contained in the LightServer Resources Reqpository - https://github.com/remixed123/LightServer_Resources
 
 ## Software Required 
-1. LightServer Application Binary  – https://github.com/remixed123/LightServer_Resources/blob/master/LightServer_Tiva_C_CC3100b.bin (Press Raw button to download)
-1. LightServer Web Pages (Only required if you want to control LightServer via a web browser) – https://github.com/remixed123/LightServer_Resources/blob/master/LightServerWeb.zip (Press Raw button to download)
-1. Texas Instruments Uniflash for TI Microcontrollers (MCU) and Sitara Processors - http://www.ti.com/tool/uniflash 
-1. Texas Instruments UniFlash for the CC3100/CC3200 – http://processors.wiki.ti.com/index.php/CCS_UniFlash_-_CC3100/CC3200_Edition 
-1. Texas Instruments CC3100/CC3200 Firmware Service Packs - http://www.ti.com/tool/cc3100sdk 
+
+You will need to obtain and install each of these software packages.
+
+1. **LightServer Application Binary**  – https://github.com/remixed123/LightServer_Resources/blob/master/LightServer_Tiva_C_CC3100b.bin (Press Raw button to download)
+1. **LightServer Web Pages** - Only required if you want to control LightServer via a web browser – https://github.com/remixed123/LightServer_Resources/blob/master/LightServerWeb.zip (Press Raw button to download)
+1. **Texas Instruments Uniflash for TI Microcontrollers (MCU) and Sitara Processors** - http://www.ti.com/tool/uniflash 
+1. **Texas Instruments UniFlash for the CC3100/CC3200** – http://processors.wiki.ti.com/index.php/CCS_UniFlash_-_CC3100/CC3200_Edition 
+1. **Texas Instruments CC3100/CC3200 Firmware Service Packs** - http://www.ti.com/tool/cc3100sdk 
 
 ## iOS Control Software
 
 Here are links to the currently published Apps on the iOS App Store.
 
-1. LightKit – https://itunes.apple.com/us/app/lightkit-rgb/id914825400?mt=8 
-1. LightDrum – https://itunes.apple.com/us/app/lightdrum/id915624484?mt=8 
-1. LightTunes – https://itunes.apple.com/us/app/lighttunes/id915369275?mt=8 
+1. **LightKit** – https://itunes.apple.com/us/app/lightkit-rgb/id914825400?mt=8 
+1. **LightDrum** – https://itunes.apple.com/us/app/lightdrum/id915624484?mt=8 
+1. **LightTunes** – https://itunes.apple.com/us/app/lighttunes/id915369275?mt=8 
 
 If you do not have an iOS device, you can control via the LightServer with any web browser by loading LightServer’s internal webpages. Features are limited, but you can still do many things such as select the colors you want, select effects etc.
 
@@ -103,18 +106,17 @@ If you would like to get involved in development, the source code to LightServer
 
 You will also need some tools and resources.
 
-1. Code Composure Studio v6 – http://www.ti.com/tool/ccstudio 
-1. CC3100 SDK (Software Development Kit) - http://www.ti.com/tool/cc3100sdk 
+1. **Code Composure Studio v6** – http://www.ti.com/tool/ccstudio 
+1. **CC3100 SDK (Software Development Kit)** - http://www.ti.com/tool/cc3100sdk 
 
 ## Hardware Items Required
 
-1. Texas Instruments Tiva C LaunchPad – https://store.ti.com/Tiva-C-LaunchPad.aspx 
-1. Texas Instruments SimpleLink Wi-Fi CC3100 BoosterPack and Advanced Emulation BoosterPack - https://store.ti.com/cc3100boost-cc31xxemuboost.aspx
-1. LightServer BoosterPack  - https://github.com/remixed123/LightServer_Resources/blob/master/LightServerBoost.zip (Press Raw to download)
-1. LightServer BoosterPack BOM items – https://github.com/remixed123/LightServer_Resources/blob/master/LightServerBoostBOM.txt
-1. RGB Lights (WS8212B). Recommended are Seeed Studios (http://www.seeedstudio.com/depot/LED-Strip-c-81_79/?ref=side) or Adafruit NeoPixels (https://www.adafruit.com/category/168)
-1. 3-Pin JST SM Plug + Receptacle Cable - https://www.adafruit.com/products/1663 
-1. 5v Power Supply (+ center). We recommend the following for many lights - https://www.adafruit.com/products/658 
+1. **Texas Instruments Tiva C LaunchPad** – https://store.ti.com/Tiva-C-LaunchPad.aspx 
+1. **Texas Instruments SimpleLink Wi-Fi CC3100 BoosterPack and Advanced Emulation BoosterPack** - https://store.ti.com/cc3100boost-cc31xxemuboost.aspx
+1. **LightServer BoosterPack**  - https://github.com/remixed123/LightServer_Resources/blob/master/LightServerBoost.zip (Press Raw to download)
+1. **LightServer BoosterPack BOM Items** – https://github.com/remixed123/LightServer_Resources/blob/master/LightServerBoostBOM.txt
+1. **RGB Lights (WS8212B)** - Recommended are Seeed Studios (http://www.seeedstudio.com/depot/LED-Strip-c-81_79/?ref=side) or Adafruit NeoPixels (https://www.adafruit.com/category/168)
+1. **5v Power Supply** - This will need a positive center. We recommend the following for many lights - https://www.adafruit.com/products/658 
 
 ***
 
