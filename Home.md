@@ -76,9 +76,13 @@ What makes LightServer special is the Apps, which include 1000s of hours of codi
 
 # Software and Hardware Prerequisites
 
+### LightServer Resources
+
+Many resources are contained in the LightServer Resources Reqpository - https://github.com/remixed123/LightServer_Resources
+
 ### Software Required 
-1. LightServer Application Binary  – Github location
-1. LightServer Web Pages (Only required if you want to control LightServer via a web browser) – Github location
+1. LightServer Application Binary  – https://github.com/remixed123/LightServer_Resources/blob/master/LightServer_Tiva_C_CC3100b.bin (Press Raw button to download)
+1. LightServer Web Pages (Only required if you want to control LightServer via a web browser) – https://github.com/remixed123/LightServer_Resources/blob/master/LightServerWeb.zip (Press Raw button to download)
 1. Texas Instruments Uniflash for TI Microcontrollers (MCU) and Sitara Processors - http://www.ti.com/tool/uniflash 
 1. Texas Instruments UniFlash for the CC3100/CC3200 – http://processors.wiki.ti.com/index.php/CCS_UniFlash_-_CC3100/CC3200_Edition 
 1. Texas Instruments CC3100/CC3200 Firmware Service Packs - http://www.ti.com/tool/cc3100sdk 
@@ -95,7 +99,7 @@ If you do not have an iOS device, you can control via the LightServer with any w
 
 ### Software Required for Development
 
-If you would like to get involved in development, the source code to LightServer has been open sourced and placed in GitHub – Link to source code on Github
+If you would like to get involved in development, the source code to LightServer has been open sourced and placed in GitHub – https://github.com/remixed123/LightServer
 
 You will also need some tools and resources.
 
