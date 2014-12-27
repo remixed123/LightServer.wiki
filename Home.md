@@ -155,7 +155,7 @@ The application firmware can be installed by using the code or the binary, you w
 1. Select **Stellaris In-Circuit Debug Interface** for Connection
 1. Select **Tiva TM4C123GH6PM** for Board or Device and then select OK
 1. Select the Program menu option and then the select Load Binary Program menu item
-1. In the Open Target Binary dialog box, select Browse and then select LightServer_Tiva_C_CC3100b.bin file (Which you should have obtained from the LightServer Resources Repository previously)
+1. In the Open Target Binary dialog box, select Browse and then select LightServer_Tiva_C_CC3100b.bin file (Which you should have obtained from the LightServer Resources Repository previously - https://github.com/remixed123/LightServer_Resources/blob/master/LightServer_Tiva_C_CC3100b.bin (Press Raw button to download))
 1. The Target Core should be Stellaris In-Circuit Debug Interface/CORTEX_M4_0, if not make sure this is selected
 1. Enter 0000 for the Start Address
 1. Press OK. 
@@ -192,13 +192,14 @@ Here is an image of the completed assembled LightServer
 
 If you would like to use the iOS apps, you can install them from the AppStore. Search on the following names to find the apps.
 
-* LightKit RGB - this is the main apps that has most features
-* LightTunes - this is a specialty music synchronization app
-* LightDrum - this is a interactive app that creates lighting effects while playing a virtual drum
+* **LightKit RGB** - this is the main apps that has most features
+* **LightTunes** - this is a specialty music synchronization app
+* **LightDrum** - this is a interactive app that creates lighting effects while playing a virtual drum
 
 **Note:** All apps are iPhone versions, so if using an iPad make sure you select the iPhone Apps option.
 
 ### Adding LightServer to Wifi Network Using SmartConfig
+
 If you wish to add LightServer to your home Wifi network, this can be accomplished simply from within LightKit. 
 
 1. Make sure LightServer is receiving power and the LED on the Tiva C LaunchPad is lite Red (if not Red, then restart LighServer while holding down the SW2 button)
@@ -215,7 +216,33 @@ If you wish to add LightServer to your home Wifi network, this can be accomplish
 ### Adding LightServer to Wifi Network Using Access Point Mode
 
 1. Please following the steps in the section below "Connecting Directly to LightServer". Once completed, return to step 2.
-1. You can no access the setup webpages from within LightKit or directly from a browser to manually enter your Wifi Router/Access Points credentials
+1. You can now access the setup webpages from within LightKit or directly from a browser to manually enter your Wifi Router/Access Points credentials
+
+**From Within LightKit**
+1. You should see a device on the Home Page of LightKit
+1. Press the arrow next to this device to open the configuration page
+1. Press the Advanced Settings option at the bottom of the Configuration Page
+1. A page now loads, and you can make the appropriate changes
+1. 1. Change Device Mode to: Station and press Apply
+1. 1. Further down the page, add the SSID (this is your Wifi Router/Access Point Name)
+1. 1. Select the Security Type, either Open, WEP, WPA1 or WPA2
+1. 1. Enter the security key/password/passcode
+1. 1. Press the Add button to add this profile
+1. You will now need to reboot LightServer so that the changes take effect
+1. Once done, the light on the Tiva C LaunchPad should now be Blue.
+1. If you have problems, you can start again, by holding down the SW2 button on the Tiva C LaunchPad while repowering LightServer, this will place LightServer is Access Point Mode again, and you can ow re-begin the process of adding your Wifi Router/Access Point Details
+
+**From Within a Web Browser**
+1. Open a web browser and type in http://lightserver.net
+1. Select the Setup tab 
+1. 1. Change Device Mode to: Station and press Apply
+1. 1. Further down the page, add the SSID (this is your Wifi Router/Access Point Name)
+1. 1. Select the Security Type, either Open, WEP, WPA1 or WPA2
+1. 1. Enter the security key/password/passcode
+1. 1. Press the Add button to add this profile
+1. You will now need to reboot LightServer so that the changes take effect
+1. Once done, the light on the Tiva C LaunchPad should now be Blue.
+1. If you have problems, you can start again, by holding down the SW2 button on the Tiva C LaunchPad while repowering LightServer, this will place LightServer is Access Point Mode again, and you can ow re-begin the process of adding your Wifi Router/Access Point Details
 
 ### Connecting Directly to LightServer
 
@@ -224,5 +251,5 @@ If you do not have a Wifi network available, or if you just prefer to. You can c
 1. Hold down button SW2 button on the Tiva C LaunchPad when you connect the power
 1. The LED on the Tiva C LaunchPad will not be lite Green
 1. Use any device to connect to the Wifi Access Point you have just created, it will be called LightServerAP. You can do this via a computer or mobile device.
-1. You will now be able to configure the Lights, this can be done by pressing the Back button to return to the Home tab and then pressing the blue arrow next to your new device name.
+1. You will now be able to configure the Lights, this can be done by pressing the Back button to return to the Home tab and then pressing the blue arrow next to your new device name. You can change the Device Name, Number of Lights and also the Chip Set and Color Order.
 
