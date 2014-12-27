@@ -132,7 +132,7 @@ The application firmware can be installed by using the code or the binary, you w
 
 **Installing Application Firmware Binary Option**
 
-1. Make sure you have installed UnFlash (Texas Instruments Uniflash for TI Microcontrollers (MCU) and Sitara Processors Version)
+1. Make sure you have installed UniFlash (Texas Instruments Uniflash for TI Microcontrollers (MCU) and Sitara Processors Version). **Note:** There are 2 different versions of UniFlash, make sure you are using the correct one!
 1. 
 1.
 1.
