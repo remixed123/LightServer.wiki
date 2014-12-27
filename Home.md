@@ -227,8 +227,9 @@ If you wish to add LightServer to your home Wifi network, this can be accomplish
 
 ### Adding LightServer to Wifi Network Using Access Point Mode
 
-1. Please following the steps in the section below "Connecting Directly to LightServer". Once completed, return to step 2.
-1. You can now access the setup webpages from within LightKit or directly from a browser to manually enter your Wifi Router/Access Points credentials
+1. Please following the steps in the section below [Connecting Directly To LightServer In Access Point Mode](https://github.com/remixed123/LightServer/wiki#connecting-directly-to-lightserver-in-access-point-mode). Once completed, return to step 2.
+1. You can now access the setup webpages from within LightKit or directly from a browser to manually enter your Wifi Router/Access Points credentials. 
+1. Select either one of the following sections blow; From Within LightKit or From Within a Web Browser.
 
 **From Within LightKit**
 
