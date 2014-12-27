@@ -128,7 +128,7 @@ Please view the video here for details - YOUTUBE or VIMEO Video
 
 ### Install LightServer Web Pages 
 
-**Note:** This is only required if you want to control LightServer via any web browser.
+**Note:** This is only required if you want to control LightServer via any web browser. Recommended, well because it is pretty cool and convenient to do so, and is actually needed if you do not have an iOS device.
 
 1. Make sure that you have connected the CC3100 BoosterPack to the CC3100 Advanced Emulation BoosterPack and plugged the USB Cable into the CC3100 Advanced Emulation BoosterPack. More details available here - http://processors.wiki.ti.com/index.php/CC31xx_Quick_Start_Guide
 1. Before starting you will need to determine the correct COM Port number. This is done by opening Device Manager in Windows Control Panel and obtaining the COM Port Number for the 3rd COM Port in the list of COM Ports.
@@ -164,7 +164,7 @@ The application firmware can be installed by using the code or the binary, you w
 
 **Installing Application Firmware Code Option**
 
-**Note:** This is only required if you intend to develop the code, add features, alter lighting effects etc. To be able to control the lights using the iOS Apps, you will not need to follow these steps.
+**Note:** This is only required if you intend to develop the code, add features, alter lighting effects etc. To be able to control the lights using the iOS Apps, you will not need to follow these steps. It is assumed that you are experienced with an advanced IDE, as Code Composure Studio (CCS) is based on Eclipse IDE.
 
 1. Install the CC3100 Software Development Kit (SDK)
 1. Install Code Composure Studio (CCS) v6
@@ -174,8 +174,19 @@ The application firmware can be installed by using the code or the binary, you w
 1. Debug the Application by pressing the debug icon, this will also install the LightServer Application on the Tiva C LaunchPad
 
 
-
 ### Assemble LightServer and Lights
+
+You will now need to assemble all the parts, which involves
+
+1. Connect the CC3100 BoosterPack to the top of Tiva C LaunchPad. Make sure you have the correct orientation, you can use the writing to make sure it is facinf the same way.
+1. Connect the assembled LightServer BoosterPack to the bottom of the Tiva C LaunchPad. Make sure you have the correct orientation. The Power Connector on the LightServer BoosterPack will be below the USB on the Tiva C LaunchPad.
+1. Connect the RGB lights to the connector on the LightServer BoosterPack
+1. Connect power to the LightServer BoosterPack power connector, making sure it is 5 volt DC.
+1. The light on the Tiva C LaunchPad should now be Red, you are now ready to move onto the next steps.
+
+Here is an image of the completed assembled LightServer
+
+<insert photo of LightServer here> 
 
 ### Installing Apps
 
@@ -214,5 +225,4 @@ If you do not have a Wifi network available, or if you just prefer to. You can c
 1. The LED on the Tiva C LaunchPad will not be lite Green
 1. Use any device to connect to the Wifi Access Point you have just created, it will be called LightServerAP. You can do this via a computer or mobile device.
 1. You will now be able to configure the Lights, this can be done by pressing the Back button to return to the Home tab and then pressing the blue arrow next to your new device name.
-
 
