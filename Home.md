@@ -198,6 +198,18 @@ If you would like to use the iOS apps, you can install them from the AppStore. S
 
 **Note:** All apps are iPhone versions, so if using an iPad make sure you select the iPhone Apps option.
 
+### Adding LightServer to a Network
+
+You have 2 main option of connecting to LightServer. 
+
+1. Station Mode - This adds LightServer to existing Wifi Network/Router/Access Point
+1. Access Point Mode - This turns LightServer into a Wifi Network/Router/Access Point. Which enables directly connecting to LightServer when no Access Point is available.
+
+You have 2 options to join LightServer to an existing Wifi Network/Router/Access Point.
+
+1. Using SmartConfig - This is a super simple 1 step process. **Highly Recommended**
+1. Using Access Point Mode - This is done via LightServer internal web pages.
+
 ### Adding LightServer to Wifi Network Using SmartConfig
 
 If you wish to add LightServer to your home Wifi network, this can be accomplished simply from within LightKit. 
@@ -244,9 +256,9 @@ If you wish to add LightServer to your home Wifi network, this can be accomplish
 1. Once done, the light on the Tiva C LaunchPad should now be Blue.
 1. If you have problems, you can start again, by holding down the SW2 button on the Tiva C LaunchPad while repowering LightServer, this will place LightServer is Access Point Mode again, and you can ow re-begin the process of adding your Wifi Router/Access Point Details
 
-### Connecting Directly to LightServer
+### Connecting Directly to LightServer in Access Point Mode
 
-If you do not have a Wifi network available, or if you just prefer to. You can connect to LightServer directly, by placing LightServer into AccessPoint mode. Please see the steps below.
+If you do not have a Wifi network available, or if you just prefer to. You can connect to LightServer directly, by placing LightServer into Access Point mode. Please see the steps below.
 
 1. Hold down button SW2 button on the Tiva C LaunchPad when you connect the power
 1. The LED on the Tiva C LaunchPad will not be lite Green
