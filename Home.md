@@ -170,7 +170,7 @@ If you wish to add LightServer to your home Wifi network, this can be accomplish
 1. Once LightServer has been added to the network, you will receive a notification tell you. You will also notice that the LED on the Tiva C LaunchPad will have turn blue.
 1. You will now be able to configure the Lights, this can be done by pressing the Back button to return to the Home tab and then pressing the blue arrow next to your new device name.
 
-Adding LightServer to Wifi Network Using Access Point Mode
+### Adding LightServer to Wifi Network Using Access Point Mode
 
 1. Please following the steps in the section below "Connecting Directly to LightServer". Once completed, return to step 2.
 1. You can no access the setup webpages from within LightKit or directly from a browser to manually enter your Wifi Router/Access Points credentials
