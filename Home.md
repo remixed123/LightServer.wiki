@@ -25,6 +25,8 @@ What makes LightServer special is the Apps, which include 1000s of hours of codi
 
 ##LightKit Feature Lists
 
+The main app is LightKit. This is the app that makes LightServer special and super simple to control. Here is an outlines of the LightKit feature list.
+
 **Home:**
 
 * Scenes: Save 6 lighting scenes, which can be instantly recalled when desired. Set the right lighting atmosphere for the moment, mood lighting to rave party.
