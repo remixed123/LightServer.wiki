@@ -147,9 +147,23 @@ Please view the video here for details - YOUTUBE or VIMEO Video
 1. 1. Now install the CC3100 BoosterPack Service Pack Firmware. Do this by selecting the Service Pack Update option and browsing to the Service Pack you obtained previously. Press OK. You may need to press the reset button on the CC3100 Advanced Emulation BoosterPack to begin the programming process.
 1. Press the Program button to program the web pages onto the CC3100 BoosterPack. You may need to press the reset button on the CC3100 Advanced Emulation BoosterPack to begin the programming process.
 
+## Assemble LightServer and Lights
+
+You will now need to assemble all the parts, which involves
+
+1. Connect the CC3100 BoosterPack to the top of Tiva C LaunchPad. Make sure you have the correct orientation, you can use the writing to make sure it is facinf the same way.
+1. Connect the assembled LightServer BoosterPack to the bottom of the Tiva C LaunchPad. Make sure you have the correct orientation. The Power Connector on the LightServer BoosterPack will be below the USB on the Tiva C LaunchPad.
+1. Connect the RGB lights to the connector on the LightServer BoosterPack
+1. Connect power to the LightServer BoosterPack power connector, making sure it is 5 volt DC.
+1. The light on the Tiva C LaunchPad should now be Red, you are now ready to move onto the next steps.
+
+Here is an image of the completed assembled LightServer
+
+<insert photo of LightServer here> 
+
 ## Install LightServer Application Firmware
 
-The application firmware can be installed by using the code or the binary, you will use different tools for these options. If you are not a programmer and are not wishing to make changes to the application code, then it is recommended that you following the Binary Option instructions below. If you are a programmer and want to make changes to the code or learn about the code, then follow the Code Option below.
+The application firmware can be installed by using the code or the binary, you will use different tools for these options. If you are not a programmer and are not wishing to make changes to the application code, then it is recommended that you following the **Binary Option** instructions below. If you are a programmer and want to make changes to the code or learn about the code, then follow the **Code Option** below.
 
 **Installing Application Firmware Binary Option**
 
@@ -176,22 +190,6 @@ The application firmware can be installed by using the code or the binary, you w
 1. Install TI-RTOS for the Tiva C by checking the appropriate box
 1. Import the Project from the LightServer Repository - https://github.com/remixed123/LightServer
 1. Debug the Application by pressing the debug icon, this will also install the LightServer Application on the Tiva C LaunchPad
-
-
-## Assemble LightServer and Lights
-
-You will now need to assemble all the parts, which involves
-
-1. Connect the CC3100 BoosterPack to the top of Tiva C LaunchPad. Make sure you have the correct orientation, you can use the writing to make sure it is facinf the same way.
-1. Connect the assembled LightServer BoosterPack to the bottom of the Tiva C LaunchPad. Make sure you have the correct orientation. The Power Connector on the LightServer BoosterPack will be below the USB on the Tiva C LaunchPad.
-1. Connect the RGB lights to the connector on the LightServer BoosterPack
-1. Connect power to the LightServer BoosterPack power connector, making sure it is 5 volt DC.
-1. The light on the Tiva C LaunchPad should now be Red, you are now ready to move onto the next steps.
-
-Here is an image of the completed assembled LightServer
-
-<insert photo of LightServer here> 
-
 ## Install iOS Apps
 
 If you would like to use the iOS apps, you can install them from the AppStore. Search on the following names to find the apps.
