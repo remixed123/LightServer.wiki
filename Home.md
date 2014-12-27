@@ -131,8 +131,17 @@ Please view the video here for details - YOUTUBE or VIMEO Video
 **Note:** This is only required if you want to control LightServer via any web browser.
 
 1. Make sure that you have connected the CC3100 BoosterPack to the CC3100 Advanced Emulation BoosterPack and plugged the USB Cable into the CC3100 Advanced Emulation BoosterPack. More details available here - http://processors.wiki.ti.com/index.php/CC31xx_Quick_Start_Guide
-1. Before starting you will need to determine the correct COM Port number. This is done by opening Device Manager in Windows Control Panel and obtaining the COM Port Number for the 3rd COM Port in the list for COM Ports.
-1. 
+1. Before starting you will need to determine the correct COM Port number. This is done by opening Device Manager in Windows Control Panel and obtaining the COM Port Number for the 3rd COM Port in the list of COM Ports.
+1. Obtain the web pages from the LightServer Resource Repository (https://github.com/remixed123/LightServer_Resources/blob/master/LightServerWeb.zip (Press Raw button to download))
+1. Extract the contents of the Zip file into the c:\lightserver folder on your hard drive
+1. Start UniFlash for the CC3100/CC3200. **Note:** There are 2 different versions of UniFlash, make sure you are using the correct one!
+1. Select File menu and the Open Configuration menu item
+1. In the Open Target Configuration dialog box, select browse and then select c:\lightserver\uniflash_template\ls.ucf file and press OK
+1. Make sure you now change the COM Port number to the one you obtained in step 2 above
+1. Before programming the web pages onto the CC3100 BoosterPack. It is advised that you update the CC3100 BoosterPack with the latest Service Pack.
+1. 1. First format the CC3100 BoosterPack. This is done by selecting the Format option, leaving the default settings and pressing Ok. You may need to press the reset button on the CC3100 Advanced Emulation BoosterPack to begin the programming process.
+1. 1. Now install the CC3100 BoosterPack Service Pack Firmware. Do this by selecting the Service Pack Update option and browsing to the Service Pack you obtained previously. Press OK. You may need to press the reset button on the CC3100 Advanced Emulation BoosterPack to begin the programming process.
+1. Press the Program button to program the web pages onto the CC3100 BoosterPack. You may need to press the reset button on the CC3100 Advanced Emulation BoosterPack to begin the programming process.
 
 ### Install LightServer Application Firmware
 
@@ -157,6 +166,7 @@ The application firmware can be installed by using the code or the binary, you w
 
 **Note:** This is only required if you intend to develop the code, add features, alter lighting effects etc. To be able to control the lights using the iOS Apps, you will not need to follow these steps.
 
+1. Install the CC3100 Software Development Kit (SDK)
 1. Install Code Composure Studio (CCS) v6
 1. From within CCS, select View menu and CCS App Center Option.
 1. Install TI-RTOS for the Tiva C by checking the appropriate box
