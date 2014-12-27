@@ -14,7 +14,7 @@ You will find the following section below to help you understand, setup and inst
 
 LightServer is a Wifi enabled embedded device which controls RGB Intelligent lighting in various ways. You can control the lights via iOS Apps or via a webpages that are on the device.
 
-The quickest way to understand what LightServer does, is to view the demos on the Vimeo - https://vimeo.com/album/3015956 
+The quickest way to understand what LightServer does, is to view the demos on Vimeo - https://vimeo.com/album/3015956 
 
 ### iOS Apps
 
