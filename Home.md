@@ -23,7 +23,7 @@ A number of iOS Apps have been developed that make controlling the lights super 
 LightKit is the main app, which has many features which are listed below. There is also LightTunes, which is a dedicated music synchronization app and LightDrum, which is an interactive Light and Drum App.
 What makes LightServer special is the Apps, which include 1000s of hours of coding to build Apps that make controlling RGB lights simple. 
 
-###LightKit Feature Lists
+##LightKit Feature Lists
 
 **Home:**
 
@@ -76,18 +76,18 @@ What makes LightServer special is the Apps, which include 1000s of hours of codi
 
 # Software and Hardware Prerequisites
 
-### LightServer Resources
+## LightServer Resources
 
 Many resources are contained in the LightServer Resources Reqpository - https://github.com/remixed123/LightServer_Resources
 
-### Software Required 
+## Software Required 
 1. LightServer Application Binary  – https://github.com/remixed123/LightServer_Resources/blob/master/LightServer_Tiva_C_CC3100b.bin (Press Raw button to download)
 1. LightServer Web Pages (Only required if you want to control LightServer via a web browser) – https://github.com/remixed123/LightServer_Resources/blob/master/LightServerWeb.zip (Press Raw button to download)
 1. Texas Instruments Uniflash for TI Microcontrollers (MCU) and Sitara Processors - http://www.ti.com/tool/uniflash 
 1. Texas Instruments UniFlash for the CC3100/CC3200 – http://processors.wiki.ti.com/index.php/CCS_UniFlash_-_CC3100/CC3200_Edition 
 1. Texas Instruments CC3100/CC3200 Firmware Service Packs - http://www.ti.com/tool/cc3100sdk 
 
-### iOS Control Software
+## iOS Control Software
 
 Here are links to the currently published Apps on the iOS App Store.
 
@@ -97,7 +97,7 @@ Here are links to the currently published Apps on the iOS App Store.
 
 If you do not have an iOS device, you can control via the LightServer with any web browser by loading LightServer’s internal webpages. Features are limited, but you can still do many things such as select the colors you want, select effects etc.
 
-### Software Required for Development
+## Software Required for Development
 
 If you would like to get involved in development, the source code to LightServer has been open sourced and placed in GitHub – https://github.com/remixed123/LightServer
 
@@ -106,7 +106,7 @@ You will also need some tools and resources.
 1. Code Composure Studio v6 – http://www.ti.com/tool/ccstudio 
 1. CC3100 SDK (Software Development Kit) - http://www.ti.com/tool/cc3100sdk 
 
-### Hardware Items Required
+## Hardware Items Required
 
 1. Texas Instruments Tiva C LaunchPad – https://store.ti.com/Tiva-C-LaunchPad.aspx 
 1. Texas Instruments SimpleLink Wi-Fi CC3100 BoosterPack and Advanced Emulation BoosterPack - https://store.ti.com/cc3100boost-cc31xxemuboost.aspx
@@ -120,13 +120,13 @@ You will also need some tools and resources.
 
 # Installation and Setup Steps
 
-### Assemble LightServer BoosterPack
+## Assemble LightServer BoosterPack
 
 You will need to solder the components onto the LightServer BoosterPack, it is a relatively simple process as there are so few parts. 
 
 Please view the video here for details - YOUTUBE or VIMEO Video 
 
-### Install LightServer Web Pages 
+## Install LightServer Web Pages 
 
 **Note:** This is only required if you want to control LightServer via any web browser. Recommended, well because it is pretty cool and convenient to do so, and is actually needed if you do not have an iOS device.
 
@@ -143,7 +143,7 @@ Please view the video here for details - YOUTUBE or VIMEO Video
 1. 1. Now install the CC3100 BoosterPack Service Pack Firmware. Do this by selecting the Service Pack Update option and browsing to the Service Pack you obtained previously. Press OK. You may need to press the reset button on the CC3100 Advanced Emulation BoosterPack to begin the programming process.
 1. Press the Program button to program the web pages onto the CC3100 BoosterPack. You may need to press the reset button on the CC3100 Advanced Emulation BoosterPack to begin the programming process.
 
-### Install LightServer Application Firmware
+## Install LightServer Application Firmware
 
 The application firmware can be installed by using the code or the binary, you will use different tools for these options. If you are not a programmer and are not wishing to make changes to the application code, then it is recommended that you following the Binary Option instructions below. If you are a programmer and want to make changes to the code or learn about the code, then follow the Code Option below.
 
@@ -174,7 +174,7 @@ The application firmware can be installed by using the code or the binary, you w
 1. Debug the Application by pressing the debug icon, this will also install the LightServer Application on the Tiva C LaunchPad
 
 
-### Assemble LightServer and Lights
+## Assemble LightServer and Lights
 
 You will now need to assemble all the parts, which involves
 
@@ -188,7 +188,7 @@ Here is an image of the completed assembled LightServer
 
 <insert photo of LightServer here> 
 
-### Installing Apps
+## Installing Apps
 
 If you would like to use the iOS apps, you can install them from the AppStore. Search on the following names to find the apps.
 
@@ -198,7 +198,7 @@ If you would like to use the iOS apps, you can install them from the AppStore. S
 
 **Note:** All apps are iPhone versions, so if using an iPad make sure you select the iPhone Apps option.
 
-### Adding LightServer to a Network
+## Adding LightServer to a Network
 
 You have 2 main option of connecting to LightServer. 
 
@@ -231,6 +231,7 @@ If you wish to add LightServer to your home Wifi network, this can be accomplish
 1. You can now access the setup webpages from within LightKit or directly from a browser to manually enter your Wifi Router/Access Points credentials
 
 **From Within LightKit**
+
 1. You should see a device on the Home Page of LightKit
 1. Press the arrow next to this device to open the configuration page
 1. Press the Advanced Settings option at the bottom of the Configuration Page
@@ -245,6 +246,7 @@ If you wish to add LightServer to your home Wifi network, this can be accomplish
 1. If you have problems, you can start again, by holding down the SW2 button on the Tiva C LaunchPad while repowering LightServer, this will place LightServer is Access Point Mode again, and you can ow re-begin the process of adding your Wifi Router/Access Point Details
 
 **From Within a Web Browser**
+
 1. Open a web browser and type in http://lightserver.net
 1. Select the Setup tab 
 1. 1. Change Device Mode to: Station and press Apply
