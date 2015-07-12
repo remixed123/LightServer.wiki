@@ -130,8 +130,6 @@ You will need to solder the components onto the LightServer BoosterPack, it is a
 
 ![LightServer BoosterPack PCB](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Boost-PCB.jpg)
 ![LightServer BoosterPack Assembled](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Boost-Assembled.jpg)
-![LightServer BoosterPack and Tiva C LaunchPad correct orientation](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Boost-Orientation.jpg)
-![LightServer Fully Assembled](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Assembled.jpg)
 
 ## Install LightServer Web Pages 
 
@@ -162,7 +160,8 @@ You will now need to assemble all the parts, which involves
 
 Here is an image of the completed assembled LightServer
 
-<insert photo of LightServer here> 
+![LightServer BoosterPack and Tiva C LaunchPad correct orientation](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Boost-Orientation.jpg)
+![LightServer Fully Assembled](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Assembled.jpg)
 
 ## Install LightServer Application Firmware
 
@@ -193,6 +192,8 @@ The application firmware can be installed by using the code or the binary, you w
 1. Install TI-RTOS for the Tiva C by checking the appropriate box
 1. Import the Project from the LightServer Repository - https://github.com/remixed123/LightServer
 1. Debug the Application by pressing the debug icon, this will also install the LightServer Application on the Tiva C LaunchPad
+## Install iOS Apps
+
 ## Install iOS Apps
 
 If you would like to use the iOS apps, you can install them from the AppStore. Search on the following names to find the apps.
@@ -272,4 +273,3 @@ If you do not have a Wifi network available, or if you just prefer to. You can c
 1. The LED on the Tiva C LaunchPad will not be lite Green
 1. Use any device to connect to the Wifi Access Point you have just created, it will be called LightServerAP. You can do this via a computer or mobile device.
 1. You will now be able to configure the Lights, this can be done by pressing the Back button to return to the Home tab and then pressing the blue arrow next to your new device name. You can change the Device Name, Number of Lights and also the Chip Set and Color Order.
-
